@@ -1,0 +1,141 @@
+:root {
+  --main-bg-color: #f5f5f5;
+  font-size: clamp(0.9375rem, calc( 0.9119rem + 1vw), 4rem);
+  font-family:"Montserrat", sans-serif;
+}
+a{
+    text-decoration: none; /* remove o sublinhado dos links */
+    color: black; /* altera a cor de todos os links das páginas */
+}
+
+h1,h2,h3,h4,h5,h6{
+   font-family: "Roboto", sans-serif;
+}
+
+body{
+  background-color: var(--main-bg-color);
+}
+header{
+  margin: 5vw;
+}
+header nav {
+  display: flex;
+  justify-content: center;
+}
+
+header nav ul  {
+  display: flex;
+  align-items: center;
+ justify-content: center;
+ gap: 13px;
+ border: 1px solid #b4b3b3;
+ border-radius: 15px;
+
+}
+header nav ul li a {
+  padding: 10px 20px;
+  display: block;
+
+ 
+}
+header nav ul li.atual a  {
+  color: white;
+  background-color: rgb(27, 27, 27);
+  border-radius: 15px;
+  padding: 10px;
+}
+.meio ul {
+  display: grid;
+  padding: 2vw 10vw 2vw 10vw;
+  justify-content: space-between;
+  margin: 5vw;
+  grid-template-columns: 1fr 1fr;
+}
+.meio ul li.tit {
+ 
+  font-size: 2.3rem;
+}
+.meio ul li.tit h2 span{
+  font-weight: bold;
+}
+.meio ul li p {
+  font-size: 1.2rem;
+  color: #4b4b4b;
+  }
+.shop > ul{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}  
+.shop > ul > li {
+    background-color: white;
+    border:  grey;
+    border-radius: 20px;
+    box-shadow: 1px 1px 4px rgb(177, 177, 177);
+}
+.shop {
+  margin: 5vw auto 0 auto;
+  width: 80%;
+  max-width: 1000px;
+}
+.shop > ul > li > h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 2vw;
+
+}
+.shop > ul > li > p {
+  line-height: 1rem;
+  color: #929292;
+  font-size: 0.5rem;
+}
+.shop > ul > li ul {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   font-weight: bold;
+  
+}
+
+.shop > ul > li ul li {
+   background-color: #e2e2e2;
+   border-radius: 8px;
+   padding: 3px;
+   margin: 1vw;
+}
+footer {
+  text-align: center;
+  color: #979797;
+  background-color: white;
+  margin: 6vw;
+  border: #a0a0a0;
+  box-shadow: 1px 1px 4px;
+  font-size: 1.1rem;
+  padding: 1vw;
+  border-radius: 8px;
+}
+/*responsividade*/
+@media only screen and (min-width: 600px) {
+  .meio{
+    display: block;
+  }
+  .shop > ul{
+    display: block;
+  }
+  header nav ul li a {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+  header nav ul {
+    gap: 10px;
+  }
+}
+
+/*connect*/
+.lista  {
+      display:grid ;
+   grid-template-columns: 1fr,1fr;
+   gap: 10px;
+  
+
+                }
